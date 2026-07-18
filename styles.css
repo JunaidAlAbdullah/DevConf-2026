@@ -255,3 +255,56 @@ img {
 .price-card.featured li {
   border-bottom: 1px solid #263a53;
 }
+
+
+/* hack */
+.hackathon {
+  background-color: #0f1b2b;
+  color: #ffffff;
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.hackathon-inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hackathon h2 {
+  font-size: 2.2rem;
+  margin: 1.2rem 0 1rem;
+}
+
+.hackathon-lead {
+  color: #b6c2d1;
+  max-width: 600px;
+  margin: 0 auto 3rem;
+}
+
+.hackathon-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  text-align: left;
+}
+
+.hackathon-item {
+  background-color: #16263d;
+  border: 1px solid #223349;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.hackathon-item h3 {
+  color: #14b8a6;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.hackathon-item p {
+  color: #b6c2d1;
+  font-size: 0.9rem;
+}
+
+
