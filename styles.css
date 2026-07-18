@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #0f1b2b;
+}
+
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.btn {
+  padding: 0.8rem 1.8rem;
+  border-radius: 6px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.btn-primary {
+  background-color: #14b8a6;
+  color: #ffffff;
+  border-color: #14b8a6;
+}
+
+.btn-primary:hover {
+  background-color: #0f9488;
+  border-color: #0f9488;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #0f1b2b;
+  border-color: #e3e7ec;
+}
+
+.btn-outline:hover {
+  border-color: #14b8a6;
+  color: #14b8a6;
+}
+
+.navbar {
+  border-bottom: 1px solid #e3e7ec;
+  background-color: #ffffff;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo img {
+  height: 40px;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 2.2rem;
+  margin: 0 auto;
+}
+
+.nav-link-btn {
+  background: transparent;
+  border: none;
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #0f1b2b;
+  cursor: pointer;
+}
+
+.nav-link-btn:hover {
+  color: #14b8a6;
+}
