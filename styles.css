@@ -87,3 +87,43 @@ img {
 .nav-link-btn:hover {
   color: #14b8a6;
 }
+
+.hero {
+  position: relative;
+  background: url('./assets/banner.jpg') center/cover no-repeat;
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(31, 36, 43, 0.8);
+}
+
+.hero-content {
+  position: relative;
+  max-width: 720px;
+  padding: 2rem;
+  color: #ffffff;
+}
+
+.hero-content h1 {
+  font-size: 3.2rem;
+  font-weight: 800;
+  margin-bottom: 1.2rem;
+}
+
+.hero-content h1 em {
+  color: #14b8a6;
+  font-style: italic;
+}
+
+.hero-content p {
+  font-size: 1.05rem;
+  color: #d7dde5;
+  margin-bottom: 2rem;
+}
