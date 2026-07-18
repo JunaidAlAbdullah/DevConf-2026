@@ -307,4 +307,39 @@ img {
   font-size: 0.9rem;
 }
 
+.footer {
+  background-color: #ffffff;
+  /* background-color: #0f1b2b; */
+  padding: 1.8rem 2rem;
+}
 
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-copy {
+  color: #000000;
+  font-size: 0.9rem;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-link-btn {
+  background: transparent;
+  border: none;
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: #000000;
+  cursor: pointer;
+}
+
+.footer-link-btn:hover {
+  color: #14b8a6;
+}
